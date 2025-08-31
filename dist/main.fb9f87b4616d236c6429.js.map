@@ -1,0 +1,1 @@
+{"version":3,"file":"main.fb9f87b4616d236c6429.js","mappings":"AAAaA,SAASC,eAAe,QAEhCC,UAAY","sources":["webpack:///./index.js"],"sourcesContent":["const root = document.getElementById(\"root\");\n\nroot.innerHTML = \"<h1>Hello World </h1>\";\n"],"names":["document","getElementById","innerHTML"],"sourceRoot":""}
